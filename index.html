@@ -220,7 +220,7 @@ footer {
       <div class="subtitle">INTELLIGENT TRADING SYSTEM</div>
     </div>
   </div>
-  <div class="status">● Hors ligne</div>
+  <div class="status" id="connectionStatus">● API non configurée</div>
 </header>
 
 <h2>Tableau de bord</h2>
@@ -241,17 +241,17 @@ Bienvenue sur votre plateforme intelligente d'analyse des marchés.
     <div class="card">
       <p class="muted">MARCHÉ OR</p>
       <h2 class="gold">XAUUSD</h2>
-      <div class="price">—</div>
-      <p class="muted">Cours en attente de connexion</p>
-      <span class="tag">Données non connectées</span>
+      <div class="price" id="priceXAU">En attente</div>
+      <p class="muted" id="updateXAU">Source : Twelve Data</p>
+      <span class="tag" id="statusXAU">API non configurée</span>
     </div>
 
     <div class="card">
       <p class="muted">MARCHÉ ARGENT</p>
       <h2 class="gold">XAGUSD</h2>
-      <div class="price">—</div>
-      <p class="muted">Cours en attente de connexion</p>
-      <span class="tag">Données non connectées</span>
+      <div class="price" id="priceXAU">En attente</div>
+      <p class="muted" id="updateXAU">Source : Twelve Data</p>
+      <span class="tag" id="statusXAU">API non configurée</span>
     </div>
 
     <div class="card full">
@@ -297,7 +297,7 @@ Bienvenue sur votre plateforme intelligente d'analyse des marchés.
     <label for="capital">Capital du compte (€)</label>
     <input id="capital" type="number" min="0" step="0.01" value="1000">
 
-    <label for="risk">Risque par position (%)</label>
+    <label for="riskPercent">Risque par position (%)</label>
     <input id="risk" type="number" min="0.1" max="5" step="0.1" value="1">
 
     <div class="result">
